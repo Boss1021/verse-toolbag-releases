@@ -1,11 +1,11 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.0.2-setup.exe",
-  "sha256": "3460f321c143133553fb43926afb47d1a884c7e092dcfe36ba34876248825182",
-  "signature": "g/nU+ESiW3xvSkj321y0zRz7j1Y5aON6Wk/xyI+aw3AZFMalZf5/Mgiye9lip4NqSLUip0/ROjmBWyJs0iDwsBG7G7qtFEgposGJP4dpxq+BnxiSpznJWoRh5YPopr3QPMX1w0O3Nl0HHAF13SNmr7XkDQiJJ5RS43bj5gTxZe2G50hSC9jR80blokSgvCMjTL+hyMxhMRU4BhunHs7dYq+XJ2aY7QA2iB7VeYpSf7Z4U9NZVIVpmLvacTdqXyxnbDu1xyz01T2tAldePquBQjnDHueWOqJkawsUPquqt/nCZW/Y7s7uLvrBGe8VJ2BEpy+9SLXQDIz77vbi6N6JBei8l9HI+38dXollH2cOo6XSpI9u2dBbo0SDGKQCSEFHwAvA0NMzSYwkdSRpUao432yomFZyHWbBir4LOLkJu/9pL758BigoBm83QNOmk4qExBDJFnF8FUdNKd4uGYu8n9vHw/m/3My40UUQDuzWQNyKqgZ4szjqXo0OYdCG8eMSlxTaJjtM7Iy9wRnoWhdc8lV71g/3gfCz8UH/EhUknBysHRSaLhde2eMXnMeRcZF8954WGfWwGL9Wup5a2LL1Hj6rP3tRkyhMwLzG0jgIq8HxX7aiGFebfmvhI8o5elvrtzroBT4Cev1juB0jt0ejQ8fQlr8jK+7aLP6hceoyvD8=",
+  "versionCode": 4,
+  "versionName": "1.1.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.1.0-setup.exe",
+  "sha256": "78b21186550d470f6a6ef4f394577b81f3329fe0c80f8c59c6fa62c53875184c",
+  "signature": "uu7xaxnDy78FIZ/iwO0KLaayfeau8Ol/7l0VVxc3Q12uD9DU7XHRXjinSBLHymANHlqyQPYqFd/RuNau0nTgAGp+rzVAMLek/ZIXrNOcGJkU+vtrY+Af3rMotL6vLhP9jjRE9cqSgJY/1VIUvBYHvVfloQrqj8Hz5XEMERnfzPQullnBsDHOKS5I/2kuDe0MRRkeKLL7M10n8/oAV/wBvvAUuE1pt9kyjyZ28z3hhytmUn/cwNO02/0FMPZ0HWDROHYPhkUIFDkXbRsd2HGdOXbBBZKKT11syWENgrpnomZ6chuHLXsFbmY2wP4xu73Knb1wsB4XXQXzk2lQ4C8NxegOgrNQFlhBJXZhhST9pSohN/mvWf62GvUrpKtdJIVsJEjKrNN1PFMUa6+c8rNZO25wZ9dCdjjPAMewJWFMRUGXimljFP8cBLKogOthKNGdxNAKJaGocvf4iOYCPAzaOvyTn+IGX2/lWNWv8gL1XaNDIDuUF1g8xa1VBwY9cLrZiYEGdrEE4u2OqzUDMsMTpVWCLZWPmdW9V9jRb4PjCpsGD3w5upQjsHIL1fSDbu6QcYl/RWNlnDv9AlvWIoTHccH0PE8Tv3xk0Ah+p24CTILoje3uEOho2/PW9Tsu9ZAF7koF389bMHKS9WAMP+kYrwU2yX3qyv6dqus9CfTBIss=",
   "notes": [
-    "Verse Toolbag now runs on Windows too",
-    "Clearer message when an update can't be checked"
+    "Accounts: log in to have the same data on your phone and computer",
+    "Friends can make their own account with their own wallet"
   ]
 }

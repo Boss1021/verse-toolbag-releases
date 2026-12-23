@@ -1,11 +1,11 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.0.2.apk",
-  "sha256": "f81e6b46429d94fd7b9cfcbfeb8cc4a0024766449f1cff47bcd94751ed2d40e0",
+  "versionCode": 4,
+  "versionName": "1.1.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.1.0.apk",
+  "sha256": "4a4add5b9f8e1d33fb27bacadad4f356af95d58b77422d64fc9ea695e92ca06a",
   "signature": "",
   "notes": [
-    "Verse Toolbag now runs on Windows too",
-    "Clearer message when an update can't be checked"
+    "Accounts: log in to have the same data on your phone and computer",
+    "Friends can make their own account with their own wallet"
   ]
 }
