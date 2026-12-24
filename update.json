@@ -1,13 +1,14 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.4.0.apk",
-  "sha256": "0c9cf316f1b121984d07ce57d730be4f6cf8e38340996bad727eab7ba3b61234",
+  "versionCode": 8,
+  "versionName": "1.5.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.5.0.apk",
+  "sha256": "cde312050d870efb7e29f092f9d8f5fb1fef69cbdccb1092f703a91479d30908",
   "signature": "",
   "notes": [
-    "On Windows, connects to the running game (Live page) and asks what each balance change was for.",
-    "Answer over the game, in the app, or on your phone over your home Wi-Fi.",
-    "Live page: warnings, contract progress, location, ship, vitals and session earnings.",
-    "All UEX commodities, a calculator, and a Board with panels you can move and resize."
+    "Transaction history: everything you ever earned or spent, newest first. Search it, and tap a line to correct it.",
+    "The wallet shows how far you're up or down this hour, today, this week and this month.",
+    "Insights has many more charts. Tap one to see the transactions behind it.",
+    "UEX prices refresh every 30 seconds. Commodities show ROI, profit per SCU, best and average sell price, and buy price.",
+    "Live and home page settings are under More. Advice can be hidden, and goes away by itself."
   ]
 }
