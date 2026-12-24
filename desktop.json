@@ -1,11 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "1.3.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.3.0-setup.exe",
-  "sha256": "147b0cb55f82442437999bbe075a99ba94a62f9c9282864314dc02d6ff8c57fb",
-  "signature": "M/rpC//1jnUXuSEA8+7SVodEMDNoSaIKjWOXT/GQnqkPZ3KC9Kpbw7x8ZPn0mEaVZ9WUI5Hq6OovfMa2hf1nCGygDKAMttYcxBAy9jdfeO6i4eOIIF6YlX9THDUTsIoOA0932I3/HomH6fQFVqbVCJUfHNT+BcRKvXg617yDabN7fA/33x0PC4gSitfG5zfbBn68Y6282BP2jSKa/O6tQAUunS98sn5CSG7PXqYCwOV7diSq9luVS7S+jV5NpPRK3ylWBJrUSuTOqOvICTZtRej7U+V0nV+2acSPzlGU1rc3KB4QZkjTLsO8jaV9FAjJwcCONPmByxIxdentmolUF4m2Wa9WbHFxrSuk42uVSsF/M9l7aEjrP64A194YDr7mdZIiruz1cYIs1hqSpw07Gq+SFzueLto/WK/B6PoLQ6y/ZsjItlN2/6XfYNq3Mk+KiV5boUJjH27omEksqBMLG6hRKn/iu44OjVI150+0f/oJNHkBIf9KM66bcEpmozv8VeSF5T3k6NIISky4uwWQZHp14qrCIE8uWmWa7VEGTph0q8LzA1Ij81DDfSeiwdhxYU3sN29bD78YTNxdjN5YsqUBcXIL18vLmsulsPfU3cX3gq6lyElDJHFLXE4MLmRQoeB++SEEa0gWn/gwyLqv5Tvp+uDsna9RaNMrDEh4lAw=",
+  "versionCode": 7,
+  "versionName": "1.4.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.4.0-setup.exe",
+  "sha256": "ff403b945349d88567cbee20a98363877c13b1483f6292ec4d9b0d6b56312970",
+  "signature": "W9LzdaIn6plSkBRbTTHBU94hEAJQSInwqy3VI+/QM5hJS8Ne4OcqF1O2OUjDGtPRC4X+9keT0FAFl0UmK+DdxnzIXkXw1hUiz5iZNt/ksOtbQjlWMFFVgrPkcghggrfzxXKgTbRx5O8Fgsg81hp1Ricw7fidD1woYin1JcaRUAlZBvwtLW/Crbw9FXEs3PIASgBGV9tcq+a9gUZ28C1X7I6hqYdFzC4hqVcpiAd3ebrUwXwbq9pvolRjEzlQiengX/Lv8zqSl7rrqA5bbYDAofnlP49PTJXVvrtozZ+LcUK+xfeROAIl5TpFumMDDb5bi1T8/KPXNNfwazAuR/D3Lr9ZyDo2d+hPB1VR2QJsNCZTfPWtGyeOB/djIaVP2uFl1iDl+CKe6Av75qhGPSr3AYY2sEeiFtevw/55G4EAqnwCmBGuWVAh4aeBqwIZgbrRNFFrtR+bMHRRghD308Cs8lygJcgzR+78A6WGcZAOgw6HzikluSf7tRUK/jBB5b/jl/m2SF53fJZiQvpf69tj2uShUAlY/JCXRhEA2wegnS8yn1yuv9z4OZnbjn/L3onAmNw7YmqowpdUZbL2lvGpUD53Bjt7NFh203PMaDCeYPDtgxLXrithT2KOZHNTlVYrY7M84RF+i151F4OguhMW7lebt1VJJ/sD8vlIDttvqRQ=",
   "notes": [
-    "Routes: put contracts, cargo, fuel and repairs under one timer and see your profit per hour",
-    "Profit per hour by activity is now on the home page"
+    "On Windows, connects to the running game (Live page) and asks what each balance change was for.",
+    "Answer over the game, in the app, or on your phone over your home Wi-Fi.",
+    "Live page: warnings, contract progress, location, ship, vitals and session earnings.",
+    "All UEX commodities, a calculator, and a Board with panels you can move and resize."
   ]
 }
