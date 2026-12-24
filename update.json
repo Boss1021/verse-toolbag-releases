@@ -1,14 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.5.0.apk",
-  "sha256": "cde312050d870efb7e29f092f9d8f5fb1fef69cbdccb1092f703a91479d30908",
+  "versionCode": 9,
+  "versionName": "1.6.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.6.0.apk",
+  "sha256": "886a7534da5559040742aeca0829113b4dd8a380817205426b1c021577a8c82e",
   "signature": "",
   "notes": [
-    "Transaction history: everything you ever earned or spent, newest first. Search it, and tap a line to correct it.",
-    "The wallet shows how far you're up or down this hour, today, this week and this month.",
-    "Insights has many more charts. Tap one to see the transactions behind it.",
-    "UEX prices refresh every 30 seconds. Commodities show ROI, profit per SCU, best and average sell price, and buy price.",
-    "Live and home page settings are under More. Advice can be hidden, and goes away by itself."
+    "Home, Insights and Live fill the screen with a grid of panels. Make the window smaller and it turns into one column.",
+    "Drag a panel's title to move it. The app remembers where you put it."
   ]
 }
