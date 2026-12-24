@@ -1,11 +1,11 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.2.0.apk",
-  "sha256": "0fba64f9854aca661f9b93565c0c0943eaf140348b9d6fbf81089d86ee35a749",
+  "versionCode": 6,
+  "versionName": "1.3.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.3.0.apk",
+  "sha256": "a2d43b232861e5a7ec05a9bee3a3cbc0d381494ec0391825a2af97c9c98e2b22",
   "signature": "",
   "notes": [
-    "Transfers: log money you send to or get from another player, under Money in / out",
-    "Players you've used before are saved in a list"
+    "Routes: put contracts, cargo, fuel and repairs under one timer and see your profit per hour",
+    "Profit per hour by activity is now on the home page"
   ]
 }
