@@ -1,11 +1,13 @@
 {
-  "versionCode": 9,
-  "versionName": "1.6.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.6.0-setup.exe",
-  "sha256": "b15a90a2b60e7f051a98439d949ea54765f2d4b910c0ed097c5f05e175c9c439",
-  "signature": "tn+sIQg703h82t/GfCH9aPLpISuiJMJXROwA3HGF2GT5b4D5JNuZRGG9k6xM1Z0cC3J5C4WHa/vUXIjn5P+Ca2dnS0ufU3tVBHKCNWYdwQbjlduuzGE0EUGn5VtX9r+sEfCc3tvyrZKG3cho1lFpUvKRYHAUY1zWQ4wh2wwia/k+wPLm1a5zW44OhnSo9twwUOoMJt9vBOnsI2+gWyqypHgs//sf7w6puyr+6FeHi+SWF8lRe2fUxdD8kAl5uCk6BqFjPf8piOzySBVAAhf23WAOpZ/TkGGf+dsdY+gHj5MtRLAkNi72Krpq09F4QlZ/xd5h4Kvudut1OmQU/8RFFmDafJwXoYAZGwMlrCyc7acnXULHthjILJofYHzkjKNFr30r20FOmL4gYukWdVg7vHPhAPHIB2IO/N4uEm12oZ+0xOC10mq5ZFNK0SfpF4Zfuyfd/1HXjWOw25uc6mPWu60TQn1VgIbEJz3ZWJlQrjR/pvk6TKrelzWy29Jjb//ejukNBAhE7QurLXj/yY3d2+Po4bAqZKd08sUeExgMxh8H/a4eMH/a54wx3hh3aIzZyBeBMS2JRvOiWFKghA8L+IHaQ7zsSR8c3Y6noT0O9YTo1S9S1Ahh7p0rVp8xwkt7TfN+vPem76am152y6hQukACv+MySlOTiv09/rok+kZg=",
+  "versionCode": 10,
+  "versionName": "1.7.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.7.0-setup.exe",
+  "sha256": "15bdab165af8a0a73e4e96db81f9772087cf6322fa25bec0d8334137d63813b7",
+  "signature": "WQxkrWZHPsJSuMDEcqKzscEoBgyHEZ5XVDyFgJP6XQ6o6XE4Lm/u0err3BASBIBjpg2qTZRQZMzecRwNTr2sKe6YRXwZZNzFvqoFxcW3nz5B3CyyRD5BycYlxM/+d/sUezYnNV68fTCJp0HArvdcJl6s3jKhHnG6RD7IWNaUj04r0sNOBpmm8gyWK2dk2OHMZpZs2X8CfE2axQ7xXB6wzGepXaxW8fvjYvANMdYZVoWZRLFRi0gUS3gRNPJbZqvizIPtO4bVJTZj1cWy2yE4A2qlALquEgh+2CK48+vfIZJwAtRKt1AM180b0oU5f9LNFk8wdhUMtm5fM+HdJIKQxMMVB2CpyPN5DcUltV8iEglcLkyVWCd3DZuTTy5EH6NS3LS70zoi2oMi2rVFhGzZ2di5D2yPv923qV9nOiKQl3GBluYM1KoBO+Y5t7pY/+wmfhetAVe0nMIG7UCArmVwYYzXMQM08EurUB9tQEqwJzqJQVqE2GpOYkgfNoyKY+RrWm345jZH2ZXj/K5DfcDdgJZK/1g31t9yXMnWIKcI0AjBSZ4ZPBIiV8qNTHVtwM6mKzCG+P46rRGRyUYo0NwlQsyYljTlg+BIQqeC61CT73Vo02Uyhsj8unMoshAyR6JT4RsmZq0PacA71j+Z0fvqov7cSGHg9jqp5uHMhCgLegQ=",
   "notes": [
-    "Home, Insights and Live fill the screen with a grid of panels. Make the window smaller and it turns into one column.",
-    "Drag a panel's title to move it. The app remembers where you put it."
+    "New: Fleet. Add your ships from a list of every ship, concepts included, with figures and factory parts.",
+    "Swap components, weapons and modules from a list of over 1,300 parts, with prices. Correct anything that's wrong.",
+    "Choose the ship you used for routes, cargo and money, and see what each ship earns.",
+    "Commodity prices have their own Market tab on the phone."
   ]
 }

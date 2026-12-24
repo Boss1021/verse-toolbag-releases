@@ -1,11 +1,13 @@
 {
-  "versionCode": 9,
-  "versionName": "1.6.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.6.0.apk",
-  "sha256": "886a7534da5559040742aeca0829113b4dd8a380817205426b1c021577a8c82e",
+  "versionCode": 10,
+  "versionName": "1.7.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.7.0.apk",
+  "sha256": "3b12bc63c232bfe8d245f11314068864d184361774e0a295f7bb5b1e7c6c9349",
   "signature": "",
   "notes": [
-    "Home, Insights and Live fill the screen with a grid of panels. Make the window smaller and it turns into one column.",
-    "Drag a panel's title to move it. The app remembers where you put it."
+    "New: Fleet. Add your ships from a list of every ship, concepts included, with figures and factory parts.",
+    "Swap components, weapons and modules from a list of over 1,300 parts, with prices. Correct anything that's wrong.",
+    "Choose the ship you used for routes, cargo and money, and see what each ship earns.",
+    "Commodity prices have their own Market tab on the phone."
   ]
 }
