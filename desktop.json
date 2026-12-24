@@ -1,11 +1,11 @@
 {
-  "versionCode": 4,
-  "versionName": "1.1.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.1.0-setup.exe",
-  "sha256": "78b21186550d470f6a6ef4f394577b81f3329fe0c80f8c59c6fa62c53875184c",
-  "signature": "uu7xaxnDy78FIZ/iwO0KLaayfeau8Ol/7l0VVxc3Q12uD9DU7XHRXjinSBLHymANHlqyQPYqFd/RuNau0nTgAGp+rzVAMLek/ZIXrNOcGJkU+vtrY+Af3rMotL6vLhP9jjRE9cqSgJY/1VIUvBYHvVfloQrqj8Hz5XEMERnfzPQullnBsDHOKS5I/2kuDe0MRRkeKLL7M10n8/oAV/wBvvAUuE1pt9kyjyZ28z3hhytmUn/cwNO02/0FMPZ0HWDROHYPhkUIFDkXbRsd2HGdOXbBBZKKT11syWENgrpnomZ6chuHLXsFbmY2wP4xu73Knb1wsB4XXQXzk2lQ4C8NxegOgrNQFlhBJXZhhST9pSohN/mvWf62GvUrpKtdJIVsJEjKrNN1PFMUa6+c8rNZO25wZ9dCdjjPAMewJWFMRUGXimljFP8cBLKogOthKNGdxNAKJaGocvf4iOYCPAzaOvyTn+IGX2/lWNWv8gL1XaNDIDuUF1g8xa1VBwY9cLrZiYEGdrEE4u2OqzUDMsMTpVWCLZWPmdW9V9jRb4PjCpsGD3w5upQjsHIL1fSDbu6QcYl/RWNlnDv9AlvWIoTHccH0PE8Tv3xk0Ah+p24CTILoje3uEOho2/PW9Tsu9ZAF7koF389bMHKS9WAMP+kYrwU2yX3qyv6dqus9CfTBIss=",
+  "versionCode": 5,
+  "versionName": "1.2.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.2.0-setup.exe",
+  "sha256": "da70d70c46b5a6f8ad20bc1eb1a95c9904a4316f393cbd36e719c241c205b134",
+  "signature": "o7TVz7AAoYf6XFrteoj44zECgvPVb46IJ0xeUYfQRW7jpmUkNEM0y0+UVw6pchskUfR6xGxhSwMDC0T52d5RpU+ttupt8GgmzGm8hkM4kwrNz22iyQb4ZdI60K+k7cTusBZ6mI4A1a1HCbu/pY/pJLMGE1UEKADQMCz6aC3EmsrnSAIlVzwRr7xhAY2h6gGF4oMR8JbZg1y/vqC78ugCBL+fKbn2Vx3A4j0lTvSATTSSRujk3hbM3VvklSPaMFNpifgiiQM0BqLHycToUhbFWKr9tOE85EwziJXNSvnCBpvLMXDdYwmMaUG0rVg4ANVjqGRdSc7C1XY3hhp1UNRFiodqJLDVyU47NpW4PODwxUUT+HVCfrsUQO02OA1vOStrICAGeGZafs2xChUy+urYeWSVVJlUKyQWMZsMLY4Eim4smDuJoALtgznNmEZv1jTD61UH0RSj5fu9KbKS6cTRvddrc4eUXa73Weq5geSjjpjIFxTMk4v8ObGUyVnhxY/+Eo0eXjMmcDeijcBrL8Q56pF9JtM2Ik35t3ZlUs8V+8YZUn72LVtPUxbNXemwnzFZmUR8cQhhSUebMdkdZNFW59+4lHaUw0ila6CAzkd5Va/iKgSjoSsUriA0b0GaPWfuDvaBAqODldfn3JoJg+sjhy8vGf4sRZmtuXmNap8hRqY=",
   "notes": [
-    "Accounts: log in to have the same data on your phone and computer",
-    "Friends can make their own account with their own wallet"
+    "Transfers: log money you send to or get from another player, under Money in / out",
+    "Players you've used before are saved in a list"
   ]
 }

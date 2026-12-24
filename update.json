@@ -1,11 +1,11 @@
 {
-  "versionCode": 4,
-  "versionName": "1.1.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.1.0.apk",
-  "sha256": "4a4add5b9f8e1d33fb27bacadad4f356af95d58b77422d64fc9ea695e92ca06a",
+  "versionCode": 5,
+  "versionName": "1.2.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.2.0.apk",
+  "sha256": "0fba64f9854aca661f9b93565c0c0943eaf140348b9d6fbf81089d86ee35a749",
   "signature": "",
   "notes": [
-    "Accounts: log in to have the same data on your phone and computer",
-    "Friends can make their own account with their own wallet"
+    "Transfers: log money you send to or get from another player, under Money in / out",
+    "Players you've used before are saved in a list"
   ]
 }
