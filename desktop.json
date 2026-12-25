@@ -1,13 +1,12 @@
 {
-  "versionCode": 10,
-  "versionName": "1.7.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.7.0-setup.exe",
-  "sha256": "15bdab165af8a0a73e4e96db81f9772087cf6322fa25bec0d8334137d63813b7",
-  "signature": "WQxkrWZHPsJSuMDEcqKzscEoBgyHEZ5XVDyFgJP6XQ6o6XE4Lm/u0err3BASBIBjpg2qTZRQZMzecRwNTr2sKe6YRXwZZNzFvqoFxcW3nz5B3CyyRD5BycYlxM/+d/sUezYnNV68fTCJp0HArvdcJl6s3jKhHnG6RD7IWNaUj04r0sNOBpmm8gyWK2dk2OHMZpZs2X8CfE2axQ7xXB6wzGepXaxW8fvjYvANMdYZVoWZRLFRi0gUS3gRNPJbZqvizIPtO4bVJTZj1cWy2yE4A2qlALquEgh+2CK48+vfIZJwAtRKt1AM180b0oU5f9LNFk8wdhUMtm5fM+HdJIKQxMMVB2CpyPN5DcUltV8iEglcLkyVWCd3DZuTTy5EH6NS3LS70zoi2oMi2rVFhGzZ2di5D2yPv923qV9nOiKQl3GBluYM1KoBO+Y5t7pY/+wmfhetAVe0nMIG7UCArmVwYYzXMQM08EurUB9tQEqwJzqJQVqE2GpOYkgfNoyKY+RrWm345jZH2ZXj/K5DfcDdgJZK/1g31t9yXMnWIKcI0AjBSZ4ZPBIiV8qNTHVtwM6mKzCG+P46rRGRyUYo0NwlQsyYljTlg+BIQqeC61CT73Vo02Uyhsj8unMoshAyR6JT4RsmZq0PacA71j+Z0fvqov7cSGHg9jqp5uHMhCgLegQ=",
+  "versionCode": 11,
+  "versionName": "1.8.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.8.0-setup.exe",
+  "sha256": "f5e2a40ad7031666c8a796c4a43723639d09a1e40096dcc23e657289895c59aa",
+  "signature": "HBfuMgEoGfNWIeUEUMIxWk3mZa0bOToqHPcWI/kMORKA0jVkpbL0MFDs9ZcTnO2f0noHamIzEkCenkCMxH6PjjnxAYK592AgwMAdJ64Nyg5nzQpqzSIpypRZuRZgGt1EyZzcAA8J+DT7ixFfeMVPWWlTN5EDgAvwRYwCp3T8ufXV6yHF0nHYxoJXEmD/n3I9/fyOmAcgf5eP0cFkIhDE3yNmxefLaYKg/ZfBswm9thCtWwUw14Utok9LKr0l3QbavrBznI1eXO+QXok0rqf8QTlch+RdNLOfFnk53P3cAtzkHxSFXux7gXuYMrqHertNnC7NZCAVI7dFgjhqGIwcf45Gr9ZJ2UqCUKxQjlx6nv/+m5DKxWnOHKotnkDIvNdjwK71TcjSRQBsSnAMvoFuFR0tFvtzWNKLjXxw9rOHT03F4vMKmu3kaWxQfFJFf5AZ34TCYyEnZNR+naehcdM+iwrYOkSalQ8t1wxS9jaAuYs81Ve1ohsv2zjADZAy0+xkmRECVpkCC1+sMXqjxQqTq0lLlw8VyEvZrE/fezmfS92o3xqOAvyzFLJxl8RAyMkw+5LHlBmMK1p+B9a5NPcxlb07kIfEcfkT7zJLhUXEhcL/DFa3WP7oagg7e2WO2HFUBHdxc6XWihmpd6h455EEorQXNflAxipHiUd216ZPvic=",
   "notes": [
-    "New: Fleet. Add your ships from a list of every ship, concepts included, with figures and factory parts.",
-    "Swap components, weapons and modules from a list of over 1,300 parts, with prices. Correct anything that's wrong.",
-    "Choose the ship you used for routes, cargo and money, and see what each ship earns.",
-    "Commodity prices have their own Market tab on the phone."
+    "New ship tracker under More: pick the ship you lost and see where it should be and how likely you are to find it.",
+    "A 3D star map of Stanton, Pyro and Nyx with real positions.",
+    "The app flashes yellow or red when your health, oxygen, food or water is in danger, with an alarm sound you can switch off."
   ]
 }

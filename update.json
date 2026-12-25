@@ -1,13 +1,12 @@
 {
-  "versionCode": 10,
-  "versionName": "1.7.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.7.0.apk",
-  "sha256": "3b12bc63c232bfe8d245f11314068864d184361774e0a295f7bb5b1e7c6c9349",
+  "versionCode": 11,
+  "versionName": "1.8.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.8.0.apk",
+  "sha256": "2cc496dd7019363a3407025d3edd8b49818ed35bf5071123a4b78a43bef1bc4f",
   "signature": "",
   "notes": [
-    "New: Fleet. Add your ships from a list of every ship, concepts included, with figures and factory parts.",
-    "Swap components, weapons and modules from a list of over 1,300 parts, with prices. Correct anything that's wrong.",
-    "Choose the ship you used for routes, cargo and money, and see what each ship earns.",
-    "Commodity prices have their own Market tab on the phone."
+    "New ship tracker under More: pick the ship you lost and see where it should be and how likely you are to find it.",
+    "A 3D star map of Stanton, Pyro and Nyx with real positions.",
+    "The app flashes yellow or red when your health, oxygen, food or water is in danger, with an alarm sound you can switch off."
   ]
 }
