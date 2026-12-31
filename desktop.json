@@ -1,13 +1,12 @@
 {
-  "versionCode": 12,
-  "versionName": "1.9.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.9.0-setup.exe",
-  "sha256": "e066a95d656e1c09de14197581755071a3c157b3cb578935bd35ba26e31ede18",
-  "signature": "Now2RUVFi2gF1YRSCDMoNnnOYagbifYSAm8vmPCSm9S7TyB9JaYBXplVYJ6R7hPTubWRPZbZC68KFksLLSwiSQ1GXWwNzgTGXCvOwVpiTpzpDOI7khXO+nHpSUWmlVHtUgoqQ/xazu7dSoi8SFWsuxXwynhFhhbI8lRpsJUQmJwHtDPo3LkYN4zqwyYRqTZL3l1OWtAhAHM1v20sEEebiqJ+0wZPlbz72BHXLE61lEzMY2OeDvZ2aEGWbneabhpAAu7pQWOVeUVdvGRvG1Uwn2ef8sJ3C2z33Jcj6b4HuUDdKEGsIyQGdnavoDBpBNR9r6LuaUjtmn63guJ5ZLJAjaHihsMbApfko1ivHnOC319ScLGYw494X8RhDL31zs/AWktpAKhQY3ex47uX7fMozwx4ykgk489pyuRZu0+ZFNLxSOisGkQd7LEvmG4vobi/04fqbVxXkwXMYU8dgNu90mYdelfQ4AGCBv0ccFrWrqO0cZAmKgeFN7rr7u1ROKTi9+i11sCrc9y5t4nYtmtryXyJI77KqUWqnao1uV7erCB5TM8mDYGoqDKFSeAUM+EPyRYtf0ySZLpIaloryK9YOzlwdmQ+yA7rIJ08FSKmcg6TzSh4ZiS9yMdQjKTV/qjsGxsyRyQxnwksjEOKd15XSoEP8sxT10IpifLmFARuST8=",
+  "versionCode": 13,
+  "versionName": "1.10.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.10.0-setup.exe",
+  "sha256": "ff6f3b08cc66c2d64f4a3b56354f335f4c7982fb5c732e5d821a3daebe902625",
+  "signature": "msLxi0AhzjFBTnKSeR+p8FnuIkacQett4zL4hNSM4G9LI0h2O5j1k7Jrgl5B5RhW7Rm5EgYH/wXJnBGYnRkmVCD9rU0jp/yIu6Okudq+a15nVYqkvykw+qxYpTpSdfsHGGSyDYPNXnhjJ1iLFcMd+LPxu2EkyjPvf7311HF+Kim03+qHLNq6s9f21zdruLpR0FyRC+0GOaHAxcmTvgqpu6ghbtKLHe+h/28IiGuNTWOd7Iq5rfRpm2O/3CB1gsU/17hw5yUeFA3gglsEjXdIYNrycyNnsrjnEm+ggTp11s/7LX46WqLkoPW77Jzsx/tKRXFnZqx2BF2Br5xJRpJuhs7QifHElnVByZg+VLdYXIGzJP0J9hdK7sF+PovfddTpzlYtYjUctGJBXACp1GAznDfIBx1mahQEcQWyKfGcHCaGOvJiKhRzqnWkMXUszSErLtR6tung747lOEeU5U57djPH/0JFOvYlWHfJbR7C+v0B2KX527j+lqKeS2So4hB4nmAnv++DMf9I/xEnoe7UZOWpJTvs0vHLXUpVkONzOcbLW1FWfjYPTgJg234o73pd1+MxHUtafD4T0MSLF0P4PrVjRABziVjTy35L+HM5gQm6hw+aKfvCmxGfOQHc2A+2W3KwjRAM8d+zvk6MtAXTmF/VrsSWT3KKgennFrkBF4Y=",
   "notes": [
-    "New: markers. Set one where you leave your ship and the app shows you the way back.",
-    "New: your exact position. Type /showlocation in the game's chat and the app picks it up.",
-    "Lost ships are found much more exactly with it.",
-    "Fixed: places in Pyro and on microTech were turned the wrong way on the star map."
+    "The star map is now its own tab. The ship tracker and your markers moved there from More.",
+    "New tools next to the map: look up any place and the way to it, see where you are, measure distances, and choose what the map shows.",
+    "Lost ships you're still looking for are on the map too."
   ]
 }
