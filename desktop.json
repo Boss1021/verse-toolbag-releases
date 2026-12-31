@@ -1,12 +1,13 @@
 {
-  "versionCode": 11,
-  "versionName": "1.8.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.8.0-setup.exe",
-  "sha256": "f5e2a40ad7031666c8a796c4a43723639d09a1e40096dcc23e657289895c59aa",
-  "signature": "HBfuMgEoGfNWIeUEUMIxWk3mZa0bOToqHPcWI/kMORKA0jVkpbL0MFDs9ZcTnO2f0noHamIzEkCenkCMxH6PjjnxAYK592AgwMAdJ64Nyg5nzQpqzSIpypRZuRZgGt1EyZzcAA8J+DT7ixFfeMVPWWlTN5EDgAvwRYwCp3T8ufXV6yHF0nHYxoJXEmD/n3I9/fyOmAcgf5eP0cFkIhDE3yNmxefLaYKg/ZfBswm9thCtWwUw14Utok9LKr0l3QbavrBznI1eXO+QXok0rqf8QTlch+RdNLOfFnk53P3cAtzkHxSFXux7gXuYMrqHertNnC7NZCAVI7dFgjhqGIwcf45Gr9ZJ2UqCUKxQjlx6nv/+m5DKxWnOHKotnkDIvNdjwK71TcjSRQBsSnAMvoFuFR0tFvtzWNKLjXxw9rOHT03F4vMKmu3kaWxQfFJFf5AZ34TCYyEnZNR+naehcdM+iwrYOkSalQ8t1wxS9jaAuYs81Ve1ohsv2zjADZAy0+xkmRECVpkCC1+sMXqjxQqTq0lLlw8VyEvZrE/fezmfS92o3xqOAvyzFLJxl8RAyMkw+5LHlBmMK1p+B9a5NPcxlb07kIfEcfkT7zJLhUXEhcL/DFa3WP7oagg7e2WO2HFUBHdxc6XWihmpd6h455EEorQXNflAxipHiUd216ZPvic=",
+  "versionCode": 12,
+  "versionName": "1.9.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.9.0-setup.exe",
+  "sha256": "e066a95d656e1c09de14197581755071a3c157b3cb578935bd35ba26e31ede18",
+  "signature": "Now2RUVFi2gF1YRSCDMoNnnOYagbifYSAm8vmPCSm9S7TyB9JaYBXplVYJ6R7hPTubWRPZbZC68KFksLLSwiSQ1GXWwNzgTGXCvOwVpiTpzpDOI7khXO+nHpSUWmlVHtUgoqQ/xazu7dSoi8SFWsuxXwynhFhhbI8lRpsJUQmJwHtDPo3LkYN4zqwyYRqTZL3l1OWtAhAHM1v20sEEebiqJ+0wZPlbz72BHXLE61lEzMY2OeDvZ2aEGWbneabhpAAu7pQWOVeUVdvGRvG1Uwn2ef8sJ3C2z33Jcj6b4HuUDdKEGsIyQGdnavoDBpBNR9r6LuaUjtmn63guJ5ZLJAjaHihsMbApfko1ivHnOC319ScLGYw494X8RhDL31zs/AWktpAKhQY3ex47uX7fMozwx4ykgk489pyuRZu0+ZFNLxSOisGkQd7LEvmG4vobi/04fqbVxXkwXMYU8dgNu90mYdelfQ4AGCBv0ccFrWrqO0cZAmKgeFN7rr7u1ROKTi9+i11sCrc9y5t4nYtmtryXyJI77KqUWqnao1uV7erCB5TM8mDYGoqDKFSeAUM+EPyRYtf0ySZLpIaloryK9YOzlwdmQ+yA7rIJ08FSKmcg6TzSh4ZiS9yMdQjKTV/qjsGxsyRyQxnwksjEOKd15XSoEP8sxT10IpifLmFARuST8=",
   "notes": [
-    "New ship tracker under More: pick the ship you lost and see where it should be and how likely you are to find it.",
-    "A 3D star map of Stanton, Pyro and Nyx with real positions.",
-    "The app flashes yellow or red when your health, oxygen, food or water is in danger, with an alarm sound you can switch off."
+    "New: markers. Set one where you leave your ship and the app shows you the way back.",
+    "New: your exact position. Type /showlocation in the game's chat and the app picks it up.",
+    "Lost ships are found much more exactly with it.",
+    "Fixed: places in Pyro and on microTech were turned the wrong way on the star map."
   ]
 }
