@@ -1,10 +1,10 @@
 {
-  "versionCode": 16,
-  "versionName": "1.13.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.13.0-setup.exe",
-  "sha256": "85dabbd09d4a00be577e1d47e0929387666b2a9bd5b0a07bfaf0ac7ab080ee6f",
-  "signature": "PBx+896kNz8C5eduSyXnDXbhhMuiaVdOQFEWZQcb41QZrmLKBQuJA4WTtAiCvxwFTOnPCUHfJAP+JCXn9MoYIMqGSNFLbDPHao7h+EAMg7tPW+qrZ6FUa2rlsjD60XO4n1oSPp6ojcEUfedMeSY8j84fZbDo5uoiOOERqMCCFhlTp2qdq8n0ueJYK+XtML2oijt1btgvkOrNXkCzamVTUV6cb8Q8tSnq30TEbD4XkZOBD0ZFSb3+amlcfiVftI0PXY1W8Xb1bAShF2BLWiA1hGmEkUvFVGwIeJ6GaB7Y09ePoo0C6ZFPnn1lbsrQCTCkeOMbFdXDJD2H46qbwj9GYQEW4PeZG+AMZQJI+WGytLCyKS31+cKS1bDLavO+fhbbbuQelBU5+iceYCpz9hkwJDJ9pxozg5jor6etShXnMTBfwX0A0pgSkDK1nffqfBxzIkBFkffgskpRDiOIP/y/hlNxU2QNC3hqmGO8RnC6Orm2Gq3IdHcLw5ctdUFc7H/9Chx3WpYjVFhajOgJOW8LlIBfI22GMNBBzg7bOIY+t0FSrfVjEdOYizpI3GsBltcV0oUoODzXM+UEvnAuRaPI8VpZO5MHRn+lPwsx57wAjDIrPITb3cwjMJRi0AMyhtZOUbb9z9xpInHybmt8sNgY0S3U7ekw78ztOhj2Sns519A=",
+  "versionCode": 17,
+  "versionName": "1.14.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.14.0-setup.exe",
+  "sha256": "a217193c762ebe681a8cb0503fb8724272aad3bbc901d086f64a22d479303e2a",
+  "signature": "cabUGaFZxXny2PTvrpt/UJFHXeDXkRh/srahBfWW1QHA9A1T0rj/1vt4EC8+W2oDjN/birF4YyOlq+WAbpJN4idBfDF3SezPChHkeWExNgBJLSlQ0yN4mC0t7G2heOqvlzWj7T+Und7mnjw7BmgCgSZNiugoQe0CmNTP9FlJrvPsf8l9UvOd4twvh03DjFbBjnPkDyxo/M7MaF18CLQ6x5U7risjGz6zw3429EElxTVL9MidY707YPseVebKSHaiOEICGU7huIqOHylpS18a7nBCps5XJ6fOpJA8RdO9qQB0yn2F/3Nc505U0Q3doxzCviMH/rzeJQWfpT7+UU93SH3TTpXxcQyCvlrElrVDRapXvFKKuRZOjD9Ohb7hRRxiaiVGZBqkPKTASpJkgpEfI0aH8tDXz98yb2jDC0WgS4Zfi3i3tIXeTxgwwqdldV4vvBCXPLuBpP/D+ncPEH9cdGKc3iULkrC9vbsp6uq+CoIi8nuBnOkGJyBJtgSofd6WHoh3UQ1ZHogASVTu/V0tVOTpzF0Jhla0SnGcp7p786EnCW4aVY2Fk+cxyRpHEkVFF/zIMEzvMH5FaUchN/zS9lcLqEPZtXOuzWwhY1+JkspdbuFTJjLtm0bfLHGv6hWi6SX3EhSNyZojCNvgrN+8vEEIgjkjeG9rf6qasdUiITs=",
   "notes": [
-    "Windows: scan a contract off your screen (Ctrl+Shift+S) to fill the planner before you accept it, including the largest box size."
+    "Drop-offs tick themselves from the game log on Windows. Route screen uses the panel grid on wide screens."
   ]
 }

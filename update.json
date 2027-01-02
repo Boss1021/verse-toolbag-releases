@@ -1,10 +1,10 @@
 {
-  "versionCode": 16,
-  "versionName": "1.13.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.13.0.apk",
-  "sha256": "bec1c9701eb2550e0da7581a474eeead9d68f7194a34a41aeb3d5d2558ff882b",
+  "versionCode": 17,
+  "versionName": "1.14.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.14.0.apk",
+  "sha256": "f7f9933621f567c8551149b2eba33304ae93b93a023966d8b1a15e36e603fbc7",
   "signature": "",
   "notes": [
-    "Windows: scan a contract off your screen (Ctrl+Shift+S) to fill the planner before you accept it, including the largest box size."
+    "Drop-offs tick themselves from the game log on Windows. Route screen uses the panel grid on wide screens."
   ]
 }
