@@ -1,10 +1,10 @@
 {
-  "versionCode": 17,
-  "versionName": "1.14.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.14.0-setup.exe",
-  "sha256": "a217193c762ebe681a8cb0503fb8724272aad3bbc901d086f64a22d479303e2a",
-  "signature": "cabUGaFZxXny2PTvrpt/UJFHXeDXkRh/srahBfWW1QHA9A1T0rj/1vt4EC8+W2oDjN/birF4YyOlq+WAbpJN4idBfDF3SezPChHkeWExNgBJLSlQ0yN4mC0t7G2heOqvlzWj7T+Und7mnjw7BmgCgSZNiugoQe0CmNTP9FlJrvPsf8l9UvOd4twvh03DjFbBjnPkDyxo/M7MaF18CLQ6x5U7risjGz6zw3429EElxTVL9MidY707YPseVebKSHaiOEICGU7huIqOHylpS18a7nBCps5XJ6fOpJA8RdO9qQB0yn2F/3Nc505U0Q3doxzCviMH/rzeJQWfpT7+UU93SH3TTpXxcQyCvlrElrVDRapXvFKKuRZOjD9Ohb7hRRxiaiVGZBqkPKTASpJkgpEfI0aH8tDXz98yb2jDC0WgS4Zfi3i3tIXeTxgwwqdldV4vvBCXPLuBpP/D+ncPEH9cdGKc3iULkrC9vbsp6uq+CoIi8nuBnOkGJyBJtgSofd6WHoh3UQ1ZHogASVTu/V0tVOTpzF0Jhla0SnGcp7p786EnCW4aVY2Fk+cxyRpHEkVFF/zIMEzvMH5FaUchN/zS9lcLqEPZtXOuzWwhY1+JkspdbuFTJjLtm0bfLHGv6hWi6SX3EhSNyZojCNvgrN+8vEEIgjkjeG9rf6qasdUiITs=",
+  "versionCode": 18,
+  "versionName": "1.14.1",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.14.1-setup.exe",
+  "sha256": "01acfd4dc849cafe9dbc75f47deb4273067e554fc2f3342e807e206611a98c03",
+  "signature": "uXcW/u7fSovdXPAQt2tGyE96yiBz38bgB6qR+Xx7f8vcKkyaexuRYjXgzrzJm3L66G2wofU3eGpRb62Q6g42mrFauRFLK8hEc8qOLZ9Rrp6/APErpdwWtytY8Irl11FIFSZvqJqL65FWJJ93Kcovavkb6bKdMWOBQOJnXeRyhxkNZexAmD85thqCDVXJMeC9gl9KnpOH9wX4BSgoWkU7y0v2sqDcL78uCzlxwcjEkjrF7c9bGb0WXnPwTxFjLaAFQ2Bivtc5bc3DVnZawFVih3jmM0UuDKxJl2g7mZLr6aDc5uWaV2uFQj2oAqBIgO/HWBLIC4K5bNEcIngPX2D7TGg6YFQ82daRox8ZJBJWWpOWPNJFDxcQokar4xRpfwY5Zuodt8fhhHcu1/0YVftMvIWP+gPLpRdNeOnKcQ/fWmVipaT4Gz/8kIP8p+pagWIfdw6fE23DX5FyR2/TDu16WXrlQNUVHADWalAVfFYtrDbhr1BPRwYX2eDichqhWRdVFeZf2KgLd1OVzZsgDXhs5oz7CWmooq8Xlv+mBcp9B9fDg5Ve6hZDYzNQtkQuU/SrpZUrW96UmiI/bfN3H9pa3P1VSkp3V8xfG1aiDbSkyrDSyjqm4hnWadycJmb/LIAZquE3dCyAemGplOYv4OCxjKCWB+sGcAt2KVmKnTgqUkw=",
   "notes": [
-    "Drop-offs tick themselves from the game log on Windows. Route screen uses the panel grid on wide screens."
+    "Contract choices on the money pop-up now show company, pay and SCU. A split drop-off from the game log now counts once."
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "versionCode": 17,
-  "versionName": "1.14.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.14.0.apk",
-  "sha256": "f7f9933621f567c8551149b2eba33304ae93b93a023966d8b1a15e36e603fbc7",
+  "versionCode": 18,
+  "versionName": "1.14.1",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.14.1.apk",
+  "sha256": "16b36b0800fa0d97131a1b876320022b6de629dfb7680194b951cbb6be33769d",
   "signature": "",
   "notes": [
-    "Drop-offs tick themselves from the game log on Windows. Route screen uses the panel grid on wide screens."
+    "Contract choices on the money pop-up now show company, pay and SCU. A split drop-off from the game log now counts once."
   ]
 }
