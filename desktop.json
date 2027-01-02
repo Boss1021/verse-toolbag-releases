@@ -1,13 +1,10 @@
 {
-  "versionCode": 15,
-  "versionName": "1.12.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.12.0-setup.exe",
-  "sha256": "1aab45c1eca03c655f9152ab7ed01f07cdd613b1c2884cad39a0d67036269c9a",
-  "signature": "XgXmN4yJJiJE9NZohGacqqUA/e9Wr8m6OGQfAxTV1n/OgdrbaI2e4O1b9AxC+Spn3+J9aR58oHmqcIaL2R7ygATrXml1+oKikXxiNSd0jvr5DEh19NO+yef0TYnB9UScNWW8d8qlqb7Y7JAVXF+22UAlvx151ud286G4ZwLd65aVaBq1lzdy7zVHQPzw4Nm+g6Dq27z3i9LpIfL9f6S18PoXW+TLghDE/7VA4ayj1g/JWjtuJuBgx/p+64cdydw3JL2cZJGv/K2KKQwmelRYyGJn4ulWpqOHgNKChi+XQ71gJ9jPimYQpAC9cn2eMLgFhHZRlAke0Zz4tFxkxlPqARUe9DCL9bCkm43KcYs/ee7k81+kn2615EPIkcyXsHFbuNDkRSpjms9dIaHS06w6M+6D/XDl0caTbErwyl9oSskWpmPI7Sr2ssY1esiehJgzcTxsygjCoHJVwAib4/mfz5TU89x7R9Hxuf5+E3BvUSEp3O2poSD9kqsmM6Y0EYS6szC8K+TrEaruzHrBKIs6iOsC0QRYv38Y+ua1uec7mvHle/HEwd7CZeSdguupQ1fB4+kOhnQCqCgbqDIJQPdT0MFPjmgcrTT/auZ6rhn07oJpxqd8hnDdlvtpGAdWQrIzG38FgxlVjOwV3UVZtosMMMglIDUQwNo768S43unEVY8=",
+  "versionCode": 16,
+  "versionName": "1.13.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.13.0-setup.exe",
+  "sha256": "85dabbd09d4a00be577e1d47e0929387666b2a9bd5b0a07bfaf0ac7ab080ee6f",
+  "signature": "PBx+896kNz8C5eduSyXnDXbhhMuiaVdOQFEWZQcb41QZrmLKBQuJA4WTtAiCvxwFTOnPCUHfJAP+JCXn9MoYIMqGSNFLbDPHao7h+EAMg7tPW+qrZ6FUa2rlsjD60XO4n1oSPp6ojcEUfedMeSY8j84fZbDo5uoiOOERqMCCFhlTp2qdq8n0ueJYK+XtML2oijt1btgvkOrNXkCzamVTUV6cb8Q8tSnq30TEbD4XkZOBD0ZFSb3+amlcfiVftI0PXY1W8Xb1bAShF2BLWiA1hGmEkUvFVGwIeJ6GaB7Y09ePoo0C6ZFPnn1lbsrQCTCkeOMbFdXDJD2H46qbwj9GYQEW4PeZG+AMZQJI+WGytLCyKS31+cKS1bDLavO+fhbbbuQelBU5+iceYCpz9hkwJDJ9pxozg5jor6etShXnMTBfwX0A0pgSkDK1nffqfBxzIkBFkffgskpRDiOIP/y/hlNxU2QNC3hqmGO8RnC6Orm2Gq3IdHcLw5ctdUFc7H/9Chx3WpYjVFhajOgJOW8LlIBfI22GMNBBzg7bOIY+t0FSrfVjEdOYizpI3GsBltcV0oUoODzXM+UEvnAuRaPI8VpZO5MHRn+lPwsx57wAjDIrPITb3cwjMJRi0AMyhtZOUbb9z9xpInHybmt8sNgY0S3U7ekw78ztOhj2Sns519A=",
   "notes": [
-    "Contract run: pick-up and drop-off places fill in as you type; new objectives copy the first one's places.",
-    "Cargo check turns yellow when nearly full, red when over.",
-    "Plan uses the grid on wide screens.",
-    "Route timer shows seconds; each objective has its own Dropped off button."
+    "Windows: scan a contract off your screen (Ctrl+Shift+S) to fill the planner before you accept it, including the largest box size."
   ]
 }

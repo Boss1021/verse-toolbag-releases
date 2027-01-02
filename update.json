@@ -1,13 +1,10 @@
 {
-  "versionCode": 15,
-  "versionName": "1.12.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.12.0.apk",
-  "sha256": "07fde33f5e774c286ca851e224acae78f304236d3f576c3c0239f1a99312c273",
+  "versionCode": 16,
+  "versionName": "1.13.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.13.0.apk",
+  "sha256": "bec1c9701eb2550e0da7581a474eeead9d68f7194a34a41aeb3d5d2558ff882b",
   "signature": "",
   "notes": [
-    "Contract run: pick-up and drop-off places fill in as you type; new objectives copy the first one's places.",
-    "Cargo check turns yellow when nearly full, red when over.",
-    "Plan uses the grid on wide screens.",
-    "Route timer shows seconds; each objective has its own Dropped off button."
+    "Windows: scan a contract off your screen (Ctrl+Shift+S) to fill the planner before you accept it, including the largest box size."
   ]
 }
