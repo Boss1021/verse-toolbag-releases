@@ -1,12 +1,11 @@
 {
-  "versionCode": 13,
-  "versionName": "1.10.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.10.0.apk",
-  "sha256": "914979657af700bfe5717167e9066f5bbb73dbe4738c19d85184dbd6bbe8b8e6",
+  "versionCode": 14,
+  "versionName": "1.11.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.11.0.apk",
+  "sha256": "e3bfc766c4a0786989eeb1f5eed1f3ec3e83090b12176455f2edefeb0eaea342",
   "signature": "",
   "notes": [
-    "The star map is now its own tab. The ship tracker and your markers moved there from More.",
-    "New tools next to the map: look up any place and the way to it, see where you are, measure distances, and choose what the map shows.",
-    "Lost ships you're still looking for are on the map too."
+    "New: Contract run under Plan. Enter the contracts you're looking at, see if the cargo fits your ship, then run them with one tap.",
+    "Routes now show what you made per minute as well as per hour."
   ]
 }

@@ -1,12 +1,11 @@
 {
-  "versionCode": 13,
-  "versionName": "1.10.0",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.10.0-setup.exe",
-  "sha256": "ff6f3b08cc66c2d64f4a3b56354f335f4c7982fb5c732e5d821a3daebe902625",
-  "signature": "msLxi0AhzjFBTnKSeR+p8FnuIkacQett4zL4hNSM4G9LI0h2O5j1k7Jrgl5B5RhW7Rm5EgYH/wXJnBGYnRkmVCD9rU0jp/yIu6Okudq+a15nVYqkvykw+qxYpTpSdfsHGGSyDYPNXnhjJ1iLFcMd+LPxu2EkyjPvf7311HF+Kim03+qHLNq6s9f21zdruLpR0FyRC+0GOaHAxcmTvgqpu6ghbtKLHe+h/28IiGuNTWOd7Iq5rfRpm2O/3CB1gsU/17hw5yUeFA3gglsEjXdIYNrycyNnsrjnEm+ggTp11s/7LX46WqLkoPW77Jzsx/tKRXFnZqx2BF2Br5xJRpJuhs7QifHElnVByZg+VLdYXIGzJP0J9hdK7sF+PovfddTpzlYtYjUctGJBXACp1GAznDfIBx1mahQEcQWyKfGcHCaGOvJiKhRzqnWkMXUszSErLtR6tung747lOEeU5U57djPH/0JFOvYlWHfJbR7C+v0B2KX527j+lqKeS2So4hB4nmAnv++DMf9I/xEnoe7UZOWpJTvs0vHLXUpVkONzOcbLW1FWfjYPTgJg234o73pd1+MxHUtafD4T0MSLF0P4PrVjRABziVjTy35L+HM5gQm6hw+aKfvCmxGfOQHc2A+2W3KwjRAM8d+zvk6MtAXTmF/VrsSWT3KKgennFrkBF4Y=",
+  "versionCode": 14,
+  "versionName": "1.11.0",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.11.0-setup.exe",
+  "sha256": "41a858a7a9741baf7ed2389f46ec2afaef98cec5b56d762fe9db64fd67c42648",
+  "signature": "EK1AdVkE/jvXWzNmr6bE5ZA3oTqPeASBD3z4z7zzxUbKCTEH/dUImYsyg9+5Sw3z1vCUQvCRJtj0DsFGCj1Am2CPXx1Ks771fyKHroNWc+BTzTU0TPu1uxV5B7Md65uk7KfN5wJu/aq76/FrN1VvWbB9AhkCJo4A0zxbTW9e05Lt+/jNhHcbXJtMgtw/tdeXgwALrfq+JpRBSyvrgK2xDxGtIcwsl/kSsiXNbaetVsLOF2IkSUOTXLzaW2kLIP2dK8uoDiwW5mZYxZhUS7iYOlPRoKAGrCZrmaCelXGEfQlnvMNLaIkQ83ON5OyWkLVFhXYRa1LI0pr1uqNprkRUBNQ1eDUBXbGU5mlZHfg3dyl0YmITK0TmXU9TSnHvbpegeXPARDg5cUWcbCZug/Q4hJ94oUp/rLFqZ6FZ2Gj8bdE1G15i2sTD0BNvcJlt8KbdRrO5lyaNCq7cZyMblBYQp8f8vXhjuflS3BbDismBCkTnzJDTxXSeWgKIGq3pUKtsedgPAD+3Zpw7s/DQLROnzo3i+UW0/fjCzpoOOX6MOwEIRij3yt5RZ1H8gB6gzTy1i59XjThvaXcr4r0DqdvzjDxPoWlnx6Q7Kq0tLMtAcKGhlqCUcXFvqHOSQ5G5wZXhTR8FaKmCNLrvT93IHYqzAlM8H82mnPm+pjUxHF7WlhE=",
   "notes": [
-    "The star map is now its own tab. The ship tracker and your markers moved there from More.",
-    "New tools next to the map: look up any place and the way to it, see where you are, measure distances, and choose what the map shows.",
-    "Lost ships you're still looking for are on the map too."
+    "New: Contract run under Plan. Enter the contracts you're looking at, see if the cargo fits your ship, then run them with one tap.",
+    "Routes now show what you made per minute as well as per hour."
   ]
 }
