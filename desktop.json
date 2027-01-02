@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "1.14.1",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.14.1-setup.exe",
-  "sha256": "01acfd4dc849cafe9dbc75f47deb4273067e554fc2f3342e807e206611a98c03",
-  "signature": "uXcW/u7fSovdXPAQt2tGyE96yiBz38bgB6qR+Xx7f8vcKkyaexuRYjXgzrzJm3L66G2wofU3eGpRb62Q6g42mrFauRFLK8hEc8qOLZ9Rrp6/APErpdwWtytY8Irl11FIFSZvqJqL65FWJJ93Kcovavkb6bKdMWOBQOJnXeRyhxkNZexAmD85thqCDVXJMeC9gl9KnpOH9wX4BSgoWkU7y0v2sqDcL78uCzlxwcjEkjrF7c9bGb0WXnPwTxFjLaAFQ2Bivtc5bc3DVnZawFVih3jmM0UuDKxJl2g7mZLr6aDc5uWaV2uFQj2oAqBIgO/HWBLIC4K5bNEcIngPX2D7TGg6YFQ82daRox8ZJBJWWpOWPNJFDxcQokar4xRpfwY5Zuodt8fhhHcu1/0YVftMvIWP+gPLpRdNeOnKcQ/fWmVipaT4Gz/8kIP8p+pagWIfdw6fE23DX5FyR2/TDu16WXrlQNUVHADWalAVfFYtrDbhr1BPRwYX2eDichqhWRdVFeZf2KgLd1OVzZsgDXhs5oz7CWmooq8Xlv+mBcp9B9fDg5Ve6hZDYzNQtkQuU/SrpZUrW96UmiI/bfN3H9pa3P1VSkp3V8xfG1aiDbSkyrDSyjqm4hnWadycJmb/LIAZquE3dCyAemGplOYv4OCxjKCWB+sGcAt2KVmKnTgqUkw=",
+  "versionCode": 19,
+  "versionName": "1.14.2",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.14.2-setup.exe",
+  "sha256": "5b6e8bf133d8b92421f36e4f445a792c3b380031653a57431d1d596a3067c562",
+  "signature": "DyLF/6uJK5q3wJ9jKtMoHGdIkRMigWjz76tbZ5/aTBCzVTBzh/vNvxI64JA4c9mZu8nF0wWRwtI86jVkp4wGB2o3SnD5iK+YfBkbgujib/pRQ2J4lSj/ngEZsGwZNXkf7CBXZEE4VP4Ug4mwJgbkwCq7+Mkmo5cPrBPByxJB7ulkUh38Z1AtUZITmDaVxOEYViiybQrAYVl3/TcEwZIK6e6mwHfwycs4ts5XCqqAjuMzKvUxGaTbOnz80HYF8kPTEejawsj7uHYpUD4cFPiiqF50bBsxZv1VhMAqBPJ+w65DvRwb3x5El2XKXq6ue8+hPkIJZZ2tmGf4VejaxvGSTki1IUskkXz9/dvEro439LkSTPcTz/22xi3sgqleROmg5jDm96IesbWNIuNivlq6royUnhVLH+mXnFZDzEU6XTC+dc9FTqBbWGbJ3ca8xUg1iRaLRW3wvXMZlYQk/Bum/8+zOOU26dTuWAfqKQ3wBf4GiFfOsYkzE8gnrUctI0fXxHcF4sz0uwWyk1ueWOoiP7Co6AhTwjkLoHMYaWyQOKtONtGbJo+qlLaOjtsIECtQTRp8979+Jck9n7G3KFRqbg8U6if5qnEPWZveD7xinfVvVSKHU36ufcrRejbWhAEZEARm9jnu+jXWZfRVko2ew7XGj8ui2OnLRBNcQ3wypz4=",
   "notes": [
-    "Contract choices on the money pop-up now show company, pay and SCU. A split drop-off from the game log now counts once."
+    "Windows: a small note shows over the game when a drop-off is ticked from the game log. Part deliveries are marked on the drop-off. You can add or fix drop-offs in the contract form on a running route."
   ]
 }

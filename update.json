@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "1.14.1",
-  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.14.1.apk",
-  "sha256": "16b36b0800fa0d97131a1b876320022b6de629dfb7680194b951cbb6be33769d",
+  "versionCode": 19,
+  "versionName": "1.14.2",
+  "url": "https://raw.githubusercontent.com/Boss1021/verse-toolbag-releases/main/verse-toolbag-1.14.2.apk",
+  "sha256": "afd38dfb42f977660ce73111a5f8f6ee02e0ba06ff9d2a5ebf3cafd1a290871a",
   "signature": "",
   "notes": [
-    "Contract choices on the money pop-up now show company, pay and SCU. A split drop-off from the game log now counts once."
+    "Windows: a small note shows over the game when a drop-off is ticked from the game log. Part deliveries are marked on the drop-off. You can add or fix drop-offs in the contract form on a running route."
   ]
 }
